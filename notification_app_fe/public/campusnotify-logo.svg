@@ -1,0 +1,92 @@
+<svg width="680" height="200" viewBox="0 0 680 200" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>CampusNotify logo</title>
+  <desc>Blue rounded square icon with a white bell, amber badge dot and signal arcs, next to the CampusNotify wordmark and tagline</desc>
+
+  <defs>
+    <clipPath id="iconClip">
+      <rect x="40" y="30" width="140" height="140" rx="32"/>
+    </clipPath>
+  </defs>
+
+  <!-- Icon background -->
+  <rect x="40" y="30" width="140" height="140" rx="32" fill="#1565C0"/>
+
+  <!-- Icon contents clipped to rounded square -->
+  <g clip-path="url(#iconClip)">
+    <g transform="translate(110, 100)">
+      <!-- Bell body -->
+      <path fill="#ffffff" d="
+        M0,-36
+        C-7,-36 -12,-31 -12,-24
+        L-12,-21
+        C-26,-17 -34,-6 -34,8
+        L-34,20
+        L-40,26
+        L-40,31
+        L40,31
+        L40,26
+        L34,20
+        L34,8
+        C34,-6 26,-17 12,-21
+        L12,-24
+        C12,-31 7,-36 0,-36
+        Z
+      "/>
+      <!-- Bell clapper -->
+      <ellipse fill="#FFB300" cx="0" cy="39" rx="8" ry="8"/>
+      <!-- Left signal arc -->
+      <path fill="none" stroke="#FFB300" stroke-width="4" stroke-linecap="round"
+        d="M-52,-14 C-58,2 -55,20 -44,32"/>
+      <!-- Right signal arc -->
+      <path fill="none" stroke="#FFB300" stroke-width="4" stroke-linecap="round"
+        d="M52,-14 C58,2 55,20 44,32"/>
+      <!-- Notification badge dot (outer amber) -->
+      <circle fill="#FFB300" cx="26" cy="-34" r="9"/>
+      <!-- Notification badge dot (inner blue cutout) -->
+      <circle fill="#1565C0" cx="26" cy="-34" r="4"/>
+    </g>
+  </g>
+
+  <!-- Wordmark: Campus (dark) -->
+  <text
+    x="205" y="95"
+    font-family="'Segoe UI', 'Inter', Arial, sans-serif"
+    font-size="52"
+    font-weight="800"
+    letter-spacing="-1"
+    fill="#1E2A3A">Campus</text>
+
+  <!-- Wordmark: Notify (amber) -->
+  <text
+    x="453" y="95"
+    font-family="'Segoe UI', 'Inter', Arial, sans-serif"
+    font-size="52"
+    font-weight="800"
+    letter-spacing="-1"
+    fill="#FFB300">Notify</text>
+
+  <!-- Divider rule -->
+  <line x1="205" y1="112" x2="620" y2="112" stroke="#3A4A5A" stroke-width="1"/>
+
+  <!-- Tagline left -->
+  <text
+    x="207" y="134"
+    font-family="'Segoe UI', 'Inter', Arial, sans-serif"
+    font-size="13"
+    font-weight="500"
+    letter-spacing="3.5"
+    fill="#7A8A9A">PRIORITY INBOX</text>
+
+  <!-- Tagline separator dot -->
+  <circle cx="396" cy="128" r="2.5" fill="#7A8A9A"/>
+
+  <!-- Tagline right -->
+  <text
+    x="408" y="134"
+    font-family="'Segoe UI', 'Inter', Arial, sans-serif"
+    font-size="13"
+    font-weight="500"
+    letter-spacing="3.5"
+    fill="#7A8A9A">REAL-TIME ALERTS</text>
+
+</svg>

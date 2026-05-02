@@ -1,0 +1,13 @@
+{
+  "name": "ra2311026050067",
+  "version": "1.0.0",
+  "description": "",
+  "main": "priority_inbox.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
